@@ -1,0 +1,6 @@
+[Tue Jul 29 00:25:08 2025] [INFO]This is a info message
+[Tue Jul 29 00:25:08 2025] [WARN]This is a warn message
+[Tue Jul 29 00:25:08 2025] [ERROR]This is a error message
+[Tue Jul 29 00:25:08 2025] [FATAL]This is a fatal message
+[Tue Jul 29 00:25:29 2025] [ERROR]This is a error message
+[Tue Jul 29 00:25:29 2025] [FATAL]This is a fatal message

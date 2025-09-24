@@ -1,0 +1,18 @@
+[Fri Sep  5 14:50:43 2025
+] [INFO] [asynclogger] [config.hpp:37]	ReadConfig start
+[Fri Sep  5 14:50:43 2025
+] [INFO] [asynclogger] [config.hpp:31]	ReadConfig complicated
+[Fri Sep  5 14:50:43 2025
+] [ERROR] [asynclogger] [DataManager.hpp:73]	Init dataManager
+[Fri Sep  5 14:50:43 2025
+] [INFO] [asynclogger] [DataManager.hpp:77]	there is no storage file info need to load
+[Fri Sep  5 14:50:43 2025
+] [ERROR] [asynclogger] [DataManager.hpp:64]	DataManger construct end
+[Fri Sep  5 14:50:43 2025
+] [DEBUG] [asynclogger] [Service.hpp:27]	Service start(Construct)
+[Fri Sep  5 14:50:43 2025
+] [DEBUG] [asynclogger] [Service.hpp:33]	Service end(Construct)
+[Fri Sep  5 14:50:43 2025
+] [ERROR] [asynclogger] [Test.cpp:13]	Service step in RunModule
+[Fri Sep  5 14:50:43 2025
+] [DEBUG] [asynclogger] [Service.hpp:67]	event_base_dispatch
